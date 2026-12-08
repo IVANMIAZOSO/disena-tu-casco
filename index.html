@@ -3,83 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Diseña tu casco de moto o de piloto online gratis</title>
-<meta name="description" content="Diseña tu casco personalizado gratis: color, franjas, llamas, bandera a cuadros, visera iridium y tu nombre. Descárgalo y compártelo.">
+<title>Diseña tu casco AGV online gratis: cambia colores y pon tu logo</title>
+<meta name="description" content="Diseña tu casco de moto gratis con fotos reales de cascos AGV: cambia el color, pon tu nombre, un logo inventado (RAYO, TURBOX) y pegatinas. Descarga y comparte.">
 <link rel="canonical" href="https://ivanmiazoso.github.io/disena-tu-casco/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Diseña tu casco de moto o de piloto online gratis">
-<meta property="og:description" content="Diseña tu casco personalizado gratis: color, franjas, llamas, bandera a cuadros, visera iridium y tu nombre. Descárgalo y compártelo.">
+<meta property="og:title" content="Diseña tu casco AGV online gratis: cambia colores y pon tu logo">
+<meta property="og:description" content="Diseña tu casco de moto gratis con fotos reales de cascos AGV: cambia el color, pon tu nombre, un logo inventado (RAYO, TURBOX) y pegatinas. Descarga y comparte.">
 <meta property="og:url" content="https://ivanmiazoso.github.io/disena-tu-casco/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/disena-tu-casco/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b6bcb">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Diseña tu casco 🪖", "url": "https://ivanmiazoso.github.io/disena-tu-casco/", "description": "Diseña tu casco personalizado gratis: color, franjas, llamas, bandera a cuadros, visera iridium y tu nombre. Descárgalo y compártelo.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puedo usar el diseño para pintar mi casco?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como inspiración. Para pintar un casco homologado acude a un taller especializado: algunas pinturas y disolventes pueden dañar la carcasa."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Diseña tu casco 🪖 con fotos reales", "url": "https://ivanmiazoso.github.io/disena-tu-casco/", "description": "Diseña tu casco de moto gratis con fotos reales de cascos AGV: cambia el color, pon tu nombre, un logo inventado (RAYO, TURBOX) y pegatinas. Descarga y comparte.", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Son cascos reales?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, fotos de cascos AGV con licencia libre de Wikimedia Commons (dominio público). Ver créditos."}}, {"@type": "Question", "name": "¿Puedo usar el diseño para pintar mi casco?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como inspiración. Para un casco homologado acude a un taller especializado."}}, {"@type": "Question", "name": "¿Cambia el color de toda la carcasa?", "acceptedAnswer": {"@type": "Answer", "text": "Cambia el color de la zona gráfica (la parte azul o roja); la base blanca, la visera y el cromado no cambian."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí."}}]}</script>
 <style>
-.cfg{display:grid;grid-template-columns:1.3fr 1fr;gap:1rem;align-items:start}
-@media(max-width:760px){.cfg{grid-template-columns:1fr}}
-.stage{position:sticky;top:.5rem;background:radial-gradient(circle at 50% 30%,#ffffff,#e9eef7);border:1px solid var(--line);border-radius:16px;padding:.6rem;z-index:2}
-@media(max-width:760px){.stage{top:0}}
-.stage svg{width:100%;height:auto;display:block}
+.pcfg{display:grid;grid-template-columns:1.35fr 1fr;gap:1rem;align-items:start}
+@media(max-width:800px){.pcfg{grid-template-columns:1fr}}
+.pstage{position:sticky;top:.4rem;background:#0f1522;border:1px solid var(--line);border-radius:16px;padding:.4rem;z-index:2;text-align:center}
+.pstage canvas{max-width:100%;max-height:58vh;width:auto;height:auto;border-radius:10px;touch-action:none;display:block;margin:0 auto;cursor:grab;background:#222}
+@media(max-width:800px){.pstage canvas{max-height:44vh}}
+.pstage .cr{font-size:.72rem;color:#aab4c8;margin:.35rem 0 0;line-height:1.25}.pstage .cr a{color:#cfe0ff}
 .opt{margin:0 0 1rem}.opt h3{font-size:1rem;margin:.2rem 0 .4rem}
 .sw{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
 .sw button{width:34px;height:34px;border-radius:50%;padding:0;border:3px solid #fff;box-shadow:0 0 0 1px #c9d0dc;cursor:pointer}
 .sw button.on{box-shadow:0 0 0 3px var(--brand)}
+.sw button.orig{background:conic-gradient(#d62828,#ffb703,#2a9d8f,#1d3557,#d62828);font-size:0}
 .sw input[type=color]{width:40px;height:36px;padding:0;border-radius:8px}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem}.chips button{background:#eef2f8;color:var(--ink);padding:.45rem .8rem;border-radius:99px;font-weight:600}
 .chips button.on{background:var(--brand);color:#fff}
+.chips.models button{padding:.5rem .9rem}
 .tools{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}.tools button{padding:.6rem .9rem}
-.score{font-weight:800;text-align:center;margin:.3rem 0 0}
-</style><script>window.CFG={"options": [{"id": "shell", "type": "color", "label": "Color del casco", "palette": ["#1d3557", "#ffffff", "#111111", "#d62828", "#ffb703", "#06d6a0", "#8338ec", "#ff6b9d", "#9ca3af"]}, {"id": "deco", "type": "variant", "label": "Diseño", "choices": [["franjas", "Franjas"], ["ninguno", "Liso"], ["llamas", "Llamas"], ["cuadros", "Bandera a cuadros"], ["estrella", "Estrella"]]}, {"id": "acc", "type": "color", "label": "Color del diseño", "palette": ["#ffffff", "#111111", "#ffd60a", "#e63946", "#06d6a0", "#3a86ff", "#ff006e", "#c0c0c0", "#ff7b00"]}, {"id": "visor", "type": "color", "label": "Visera", "palette": ["#222831", "#9ad1ff", "url(#iri)", "#ffb703", "#c0c0c0"]}, {"id": "txt", "type": "color", "label": "Color del nombre", "palette": ["#ffffff", "#111111", "#e63946", "#ffd60a", "#3a86ff"]}, {"id": "name", "type": "text", "label": "Tu nombre o apodo", "def": "TU NOMBRE", "max": 12}], "scoreLabel": "Nivel piloto", "shareText": "Este es mi casco de piloto 🪖🏁", "file": "mi-casco"};</script>
+.layered{border:1px dashed #b9c4d8;border-radius:12px;padding:.7rem;background:#f8fafd}
+.layered .row{display:flex;gap:.5rem;align-items:center;margin:.4rem 0;flex-wrap:wrap}
+.layered .row label{margin:0;min-width:5.2rem;font-weight:600;font-size:.85rem}
+.layered input[type=range]{flex:1;min-width:120px;padding:0}
+.layered input[type=text]{flex:1;min-width:140px}
+.layered input[type=color]{width:44px;height:34px;padding:0}
+.emo button{font-size:1.3rem;padding:.2rem .45rem;background:#fff;border:1px solid var(--line);border-radius:10px}
+.credits li{font-size:.9rem;margin:.35rem 0}
+.tm{font-size:.8rem;color:var(--muted)}
+</style><script>window.PCFG={"models": [{"id": "agv1", "name": "Casco integral AGV (azul)", "photo": "photos/agv1.jpg", "mask": "photos/agv1-m.png", "sec": false, "layers": [{"text": "RAYO", "x": 0.645, "y": 0.2, "size": 0.034, "rot": 0, "color": "#ffffff", "bg": "#111111", "shape": "pill", "font": "impact"}, {"text": "TU NOMBRE", "x": 0.45, "y": 0.8, "size": 0.055, "rot": -6, "color": "#ffffff", "bg": "", "shape": "rect", "font": "impact", "stroke": "#000000"}], "author": "Sportingn", "lic": "Public domain", "licurl": "", "page": "https://commons.wikimedia.org/wiki/File:AGV_Airtech_DSC00424.JPG"}, {"id": "agv2", "name": "Casco AGV (corazón rojo)", "photo": "photos/agv2.jpg", "mask": "photos/agv2-m.png", "sec": false, "layers": [{"text": "R", "x": 0.466, "y": 0.612, "size": 0.08, "rot": 0, "color": "#ffffff", "bg": "#111111", "shape": "circle", "font": "impact"}, {"text": "TU NOMBRE", "x": 0.5, "y": 0.9, "size": 0.06, "rot": 0, "color": "#ffffff", "bg": "", "shape": "rect", "font": "impact", "stroke": "#000000"}], "author": "Jerembeye", "lic": "Public domain", "licurl": "", "page": "https://commons.wikimedia.org/wiki/File:100_1389.JPG"}], "palette": ["#d62828", "#1d3557", "#111111", "#f1f1f1", "#ffb703", "#2a9d8f", "#8338ec", "#ff6b9d", "#6c757d", "#00b4d8", "#7cb518", "#ff7b00"], "palette2": null, "ambients": [["orig", "Original"], ["atardecer", "Atardecer"], ["noche", "Noche"], ["byn", "Blanco y negro"], ["neon", "Neón"], ["vintage", "Vintage"], ["invierno", "Invierno"]], "brands": ["TURBOX", "NEKO MOTORS", "RAYO", "ZORRO", "KAIJU", "VOLTIX", "DRIFTA", "LOBO"], "emojis": ["🔥", "⚡", "🏁", "💀", "🐺", "🦊", "⭐", "🚀", "❤️", "👑", "🐱", "💥", "🏆", "😎"], "shareText": "Mira el casco que he diseñado 🪖🔥", "file": "mi-casco"};</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="./">🪖 Diseña tu Casco</a></div></header>
 <main class="wrap">
 <section class="hero">
-<span class="badge">Gratis · Sin registro · Comparte tu diseño</span>
-<h1>Diseña tu casco 🪖</h1>
-<p class="lead">Crea tu casco de piloto con tu nombre, visera iridium y el diseño más bestia. Gratis y sin registro.</p>
+<span class="badge">Fotos reales · Gratis · Sin registro</span>
+<h1>Diseña tu casco 🪖 con fotos reales</h1>
+<p class="lead">Dos cascos AGV de verdad para personalizar: cambia el color, tapa el logo con el tuyo y añade tu nombre o pegatinas. Gratis y sin registro.</p>
 </section>
 <p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
 
-<section class="cfg">
-<div class="stage" id="stage"><svg viewBox="0 0 500 380" role="img" aria-label="Tu casco personalizado">
-<defs><clipPath id="hclip"><path d="M70 230 Q60 90 220 60 Q380 40 430 170 Q440 220 420 270 L330 300 L120 300 Q75 290 70 230 Z"/></clipPath>
-<linearGradient id="iri" x1="0" x2="1"><stop offset="0" stop-color="#ff00cc"/><stop offset=".5" stop-color="#3333ff"/><stop offset="1" stop-color="#00ffcc"/></linearGradient>
-<linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-<ellipse cx="250" cy="335" rx="190" ry="14" fill="#000" opacity=".15"/>
-<path d="M70 230 Q60 90 220 60 Q380 40 430 170 Q440 220 420 270 L330 300 L120 300 Q75 290 70 230 Z" data-part="shell" fill="#ffffff" stroke="#222" stroke-width="3"/>
-<g clip-path="url(#hclip)">
-<g data-g="deco" data-v="franjas"><path d="M150 40 L190 40 L170 320 L130 320 Z" data-part="acc" fill="#e63946"/><path d="M200 40 L220 40 L200 320 L180 320 Z" data-part="acc" fill="#e63946"/></g>
-<g data-g="deco" data-v="llamas"><path d="M60 300 C90 240 120 260 130 200 C150 240 170 220 180 170 C200 220 230 210 240 160 C250 220 280 230 300 190 C300 240 330 250 360 230 L360 320 L60 320 Z" data-part="acc" fill="#ff7b00"/></g>
-<g data-g="deco" data-v="cuadros"><rect x="90" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="90" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="90" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="90" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="90" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="310" width="30" height="30" data-part="acc" fill="#111"/></g>
-<g data-g="deco" data-v="estrella"><path d="M200 120 L218 165 L266 168 L229 197 L242 243 L200 217 L158 243 L171 197 L134 168 L182 165 Z" data-part="acc" fill="#ffd60a"/></g>
-<rect x="0" y="40" width="500" height="160" fill="url(#hs)"/>
-</g>
-<path d="M260 140 Q380 120 425 175 Q430 215 415 240 L270 235 Q245 190 260 140 Z" data-part="visor" fill="#222831" stroke="#111" stroke-width="3"/>
-<path d="M280 150 Q350 138 400 160" stroke="#fff" stroke-width="5" opacity=".35" fill="none"/>
-<path d="M120 300 L330 300 L320 316 L130 316 Z" fill="#222"/>
-<text x="150" y="275" font-size="30" font-family="Arial Black,Arial,sans-serif" data-part="txt" fill="#111" data-text="name">TU NOMBRE</text>
-</svg><p class="score" id="score"></p></div>
+<section class="pcfg">
+<div class="pstage"><canvas id="cv" width="1400" height="900" aria-label="Foto real editable de tu casco"></canvas><p class="cr" id="credit"></p></div>
 <div class="card" style="margin:0">
-<div id="controls"></div>
-<div class="tools"><button type="button" id="random">🎲 Aleatorio</button><button type="button" class="secondary" id="download">⬇️ Descargar PNG</button><button type="button" class="btn green" id="share">📤 Compartir</button></div>
+<div class="opt"><h3>1 · Elige el modelo real</h3><div class="chips models" id="models"></div></div>
+<div class="opt"><h3>2 · Color del diseño principal</h3><div class="sw" id="bodyBox"></div></div>
+<div class="opt" id="secBox"><h3>2b · Color secundario (detalles)</h3><div class="sw" id="secBox2"></div></div>
+<div class="opt"><h3>3 · Acabado</h3><div class="chips" id="fin"></div></div>
+<div class="opt"><h3>4 · Ambiente de la foto</h3><div class="chips" id="amb"></div></div>
+<div class="opt layered"><h3>5 · Logos, textos y pegatinas <small>(arrástralos sobre la foto)</small></h3>
+<p class="hint" style="margin:0 0 .4rem">Cambia el logo original por el que quieras: <strong>la capa ya viene con una marca inventada</strong>. Mueve con el dedo, estira el punto azul para cambiar tamaño y giro.</p>
+<div class="chips" id="layerChips"></div>
+<div id="layerEd">
+<div class="row"><label for="lt">Texto</label><input type="text" id="lt" maxlength="22"></div>
+<div class="row"><label for="lf">Fuente</label><select id="lf" style="flex:1"><option value="black">Negrita</option><option value="impact">Impact</option><option value="serif">Elegante</option><option value="mono">Máquina</option><option value="script">Manuscrita</option><option value="emoji">Emoji</option></select><label for="lc" style="min-width:auto">Color</label><input type="color" id="lc"></div>
+<div class="row"><label for="ls">Tamaño</label><input type="range" id="ls" min="10" max="300"></div>
+<div class="row"><label for="lr">Giro</label><input type="range" id="lr" min="-180" max="180"></div>
+<div class="row"><label><input type="checkbox" id="lbOn" style="width:auto"> Fondo</label><input type="color" id="lb" value="#111111"><select id="lsh" style="flex:1;max-width:9rem"><option value="rect">Rectángulo</option><option value="pill">Píldora</option><option value="circle">Círculo</option></select><label style="min-width:auto"><input type="checkbox" id="lso" style="width:auto"> Contorno</label></div>
+<div class="row"><button type="button" class="secondary" id="ldel">🗑️ Borrar capa</button></div>
+</div>
+<div class="row"><button type="button" id="addText">➕ Añadir texto</button></div>
+<p class="hint" style="margin:.2rem 0">Marcas inventadas (puedes escribir cualquiera):</p><div class="chips" id="brands"></div>
+<p class="hint" style="margin:.5rem 0 .2rem">Pegatinas:</p><div class="emo" id="emo"></div>
+</div>
+<div class="tools"><button type="button" id="random">🎲 Aleatorio</button><button type="button" class="secondary" id="reset">↺ Original</button><button type="button" class="secondary" id="download">⬇️ Descargar PNG</button><button type="button" class="btn green" id="share">📤 Compartir</button></div>
 <p class="hint">Tu diseño se guarda en el enlace: compártelo y tus amigos verán exactamente lo que has creado.</p>
 </div>
 </section>
-
+<p class="note">Fotos reales con licencia libre. El color se cambia con una máscara sobre la foto (es un tinte realista, no un repintado perfecto: los reflejos y los cromados no cambian). Las marcas que aparecen por defecto son <strong>inventadas</strong>; el logo original puede asomar si no lo cubres con una capa.</p>
 <div class="ad-slot" data-slot="top"></div>
 <section class="card"><h2>Inspírate en productos reales</h2><ul class="aff-list"><li><a data-amazon="casco moto integral">Cascos integrales →</a></li><li><a data-amazon="visera iridium casco">Viseras iridium →</a></li><li><a data-amazon="pegatinas casco moto">Vinilos para casco →</a></li></ul><p class="disclosure" data-amazon-disclosure>Enlaces a Amazon. Como afiliado de Amazon obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p></section>
-<section class="card"><h2>Diseñador de cascos personalizados</h2><p>Personaliza un <strong>casco de moto o de F1</strong> en segundos: elige el color base, un diseño (franjas, llamas, bandera a cuadros o estrella), la visera (ahumada, transparente, iridium o dorada) y escribe tu nombre o apodo.</p><p>Ideal para inspirarte antes de pintar o vinilar tu casco real, o simplemente para presumir.</p></section>
-<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Puedo usar el diseño para pintar mi casco?</summary><p>Sí, como inspiración. Para pintar un casco homologado acude a un taller especializado: algunas pinturas y disolventes pueden dañar la carcasa.</p></details><details><summary>¿Es gratis?</summary><p>Sí.</p></details></section>
+<section class="card"><h2>Diseñador de cascos con fotos reales</h2><p>Personaliza <strong>un casco AGV real</strong>: elige el color del dibujo (azul o rojo en las fotos originales), prueba un ambiente, cubre el logo con una marca inventada y escribe tu nombre o apodo. Es ideal para inspirarte antes de pintar o vinilar tu casco real.</p><p>Para pintar un casco homologado acude a un taller especializado: algunas pinturas y disolventes pueden dañar la carcasa.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Son cascos reales?</summary><p>Sí, fotos de cascos AGV con licencia libre de Wikimedia Commons (dominio público). Ver créditos.</p></details><details><summary>¿Puedo usar el diseño para pintar mi casco?</summary><p>Sí, como inspiración. Para un casco homologado acude a un taller especializado.</p></details><details><summary>¿Cambia el color de toda la carcasa?</summary><p>Cambia el color de la zona gráfica (la parte azul o roja); la base blanca, la visera y el cromado no cambian.</p></details><details><summary>¿Es gratis?</summary><p>Sí.</p></details></section>
+<section class="card credits" id="creditos"><h2>Créditos de las fotos</h2><ul><li><strong>Casco integral AGV (azul)</strong>: foto «AGV Airtech DSC00424.JPG» de <em>Sportingn</em>, licencia Public domain, <a href="https://commons.wikimedia.org/wiki/File:AGV_Airtech_DSC00424.JPG" target="_blank" rel="noopener nofollow">fuente en Wikimedia Commons</a>. Recoloreada y redimensionada.</li><li><strong>Casco AGV (corazón rojo)</strong>: foto «100 1389.JPG» de <em>Jerembeye</em>, licencia Public domain, <a href="https://commons.wikimedia.org/wiki/File:100_1389.JPG" target="_blank" rel="noopener nofollow">fuente en Wikimedia Commons</a>. Recoloreada y redimensionada.</li></ul>
+<p class="tm">Las fotografías proceden de Wikimedia Commons y se usan según sus licencias (CC0, dominio público, CC BY o CC BY-SA). Las versiones editadas aquí son obras derivadas; si compartes una captura, mantén el crédito del autor. Los nombres de marcas y modelos reales se citan solo para identificar el modelo fotografiado (uso nominativo); este sitio no está afiliado a ningún fabricante ni los respalda. Las marcas por defecto de esta herramienta son ficticias.</p></section>
 
 </main>
 <footer><div class="wrap">
-<p>Juego/configurador gratuito para crear y compartir diseños. Las imágenes son ilustraciones; no vendemos estos productos.</p>
+<p>Configurador gratuito con fotos reales de Wikimedia Commons (ver créditos). No vendemos estos productos ni estamos afiliados a ninguna marca.</p>
 <p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
 <p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
 </div></footer>
