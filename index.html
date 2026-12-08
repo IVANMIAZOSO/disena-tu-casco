@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diseña tu casco de moto o de piloto online gratis</title>
+<meta name="description" content="Diseña tu casco personalizado gratis: color, franjas, llamas, bandera a cuadros, visera iridium y tu nombre. Descárgalo y compártelo.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/disena-tu-casco/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Diseña tu casco de moto o de piloto online gratis">
+<meta property="og:description" content="Diseña tu casco personalizado gratis: color, franjas, llamas, bandera a cuadros, visera iridium y tu nombre. Descárgalo y compártelo.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/disena-tu-casco/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/disena-tu-casco/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Diseña tu casco 🪖", "url": "https://ivanmiazoso.github.io/disena-tu-casco/", "description": "Diseña tu casco personalizado gratis: color, franjas, llamas, bandera a cuadros, visera iridium y tu nombre. Descárgalo y compártelo.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puedo usar el diseño para pintar mi casco?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como inspiración. Para pintar un casco homologado acude a un taller especializado: algunas pinturas y disolventes pueden dañar la carcasa."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí."}}]}</script>
+<style>
+.cfg{display:grid;grid-template-columns:1.3fr 1fr;gap:1rem;align-items:start}
+@media(max-width:760px){.cfg{grid-template-columns:1fr}}
+.stage{position:sticky;top:.5rem;background:radial-gradient(circle at 50% 30%,#ffffff,#e9eef7);border:1px solid var(--line);border-radius:16px;padding:.6rem;z-index:2}
+@media(max-width:760px){.stage{top:0}}
+.stage svg{width:100%;height:auto;display:block}
+.opt{margin:0 0 1rem}.opt h3{font-size:1rem;margin:.2rem 0 .4rem}
+.sw{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.sw button{width:34px;height:34px;border-radius:50%;padding:0;border:3px solid #fff;box-shadow:0 0 0 1px #c9d0dc;cursor:pointer}
+.sw button.on{box-shadow:0 0 0 3px var(--brand)}
+.sw input[type=color]{width:40px;height:36px;padding:0;border-radius:8px}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}.chips button{background:#eef2f8;color:var(--ink);padding:.45rem .8rem;border-radius:99px;font-weight:600}
+.chips button.on{background:var(--brand);color:#fff}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}.tools button{padding:.6rem .9rem}
+.score{font-weight:800;text-align:center;margin:.3rem 0 0}
+</style><script>window.CFG={"options": [{"id": "shell", "type": "color", "label": "Color del casco", "palette": ["#1d3557", "#ffffff", "#111111", "#d62828", "#ffb703", "#06d6a0", "#8338ec", "#ff6b9d", "#9ca3af"]}, {"id": "deco", "type": "variant", "label": "Diseño", "choices": [["franjas", "Franjas"], ["ninguno", "Liso"], ["llamas", "Llamas"], ["cuadros", "Bandera a cuadros"], ["estrella", "Estrella"]]}, {"id": "acc", "type": "color", "label": "Color del diseño", "palette": ["#ffffff", "#111111", "#ffd60a", "#e63946", "#06d6a0", "#3a86ff", "#ff006e", "#c0c0c0", "#ff7b00"]}, {"id": "visor", "type": "color", "label": "Visera", "palette": ["#222831", "#9ad1ff", "url(#iri)", "#ffb703", "#c0c0c0"]}, {"id": "txt", "type": "color", "label": "Color del nombre", "palette": ["#ffffff", "#111111", "#e63946", "#ffd60a", "#3a86ff"]}, {"id": "name", "type": "text", "label": "Tu nombre o apodo", "def": "TU NOMBRE", "max": 12}], "scoreLabel": "Nivel piloto", "shareText": "Este es mi casco de piloto 🪖🏁", "file": "mi-casco"};</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">🪖 Diseña tu Casco</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Gratis · Sin registro · Comparte tu diseño</span>
+<h1>Diseña tu casco 🪖</h1>
+<p class="lead">Crea tu casco de piloto con tu nombre, visera iridium y el diseño más bestia. Gratis y sin registro.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="cfg">
+<div class="stage" id="stage"><svg viewBox="0 0 500 380" role="img" aria-label="Tu casco personalizado">
+<defs><clipPath id="hclip"><path d="M70 230 Q60 90 220 60 Q380 40 430 170 Q440 220 420 270 L330 300 L120 300 Q75 290 70 230 Z"/></clipPath>
+<linearGradient id="iri" x1="0" x2="1"><stop offset="0" stop-color="#ff00cc"/><stop offset=".5" stop-color="#3333ff"/><stop offset="1" stop-color="#00ffcc"/></linearGradient>
+<linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<ellipse cx="250" cy="335" rx="190" ry="14" fill="#000" opacity=".15"/>
+<path d="M70 230 Q60 90 220 60 Q380 40 430 170 Q440 220 420 270 L330 300 L120 300 Q75 290 70 230 Z" data-part="shell" fill="#ffffff" stroke="#222" stroke-width="3"/>
+<g clip-path="url(#hclip)">
+<g data-g="deco" data-v="franjas"><path d="M150 40 L190 40 L170 320 L130 320 Z" data-part="acc" fill="#e63946"/><path d="M200 40 L220 40 L200 320 L180 320 Z" data-part="acc" fill="#e63946"/></g>
+<g data-g="deco" data-v="llamas"><path d="M60 300 C90 240 120 260 130 200 C150 240 170 220 180 170 C200 220 230 210 240 160 C250 220 280 230 300 190 C300 240 330 250 360 230 L360 320 L60 320 Z" data-part="acc" fill="#ff7b00"/></g>
+<g data-g="deco" data-v="cuadros"><rect x="90" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="40" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="70" width="30" height="30" data-part="acc" fill="#111"/><rect x="90" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="100" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="130" width="30" height="30" data-part="acc" fill="#111"/><rect x="90" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="160" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="190" width="30" height="30" data-part="acc" fill="#111"/><rect x="90" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="220" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="250" width="30" height="30" data-part="acc" fill="#111"/><rect x="90" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="150" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="210" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="270" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="330" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="390" y="280" width="30" height="30" data-part="acc" fill="#111"/><rect x="60" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="120" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="180" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="240" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="300" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="360" y="310" width="30" height="30" data-part="acc" fill="#111"/><rect x="420" y="310" width="30" height="30" data-part="acc" fill="#111"/></g>
+<g data-g="deco" data-v="estrella"><path d="M200 120 L218 165 L266 168 L229 197 L242 243 L200 217 L158 243 L171 197 L134 168 L182 165 Z" data-part="acc" fill="#ffd60a"/></g>
+<rect x="0" y="40" width="500" height="160" fill="url(#hs)"/>
+</g>
+<path d="M260 140 Q380 120 425 175 Q430 215 415 240 L270 235 Q245 190 260 140 Z" data-part="visor" fill="#222831" stroke="#111" stroke-width="3"/>
+<path d="M280 150 Q350 138 400 160" stroke="#fff" stroke-width="5" opacity=".35" fill="none"/>
+<path d="M120 300 L330 300 L320 316 L130 316 Z" fill="#222"/>
+<text x="150" y="275" font-size="30" font-family="Arial Black,Arial,sans-serif" data-part="txt" fill="#111" data-text="name">TU NOMBRE</text>
+</svg><p class="score" id="score"></p></div>
+<div class="card" style="margin:0">
+<div id="controls"></div>
+<div class="tools"><button type="button" id="random">🎲 Aleatorio</button><button type="button" class="secondary" id="download">⬇️ Descargar PNG</button><button type="button" class="btn green" id="share">📤 Compartir</button></div>
+<p class="hint">Tu diseño se guarda en el enlace: compártelo y tus amigos verán exactamente lo que has creado.</p>
+</div>
+</section>
+
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>Inspírate en productos reales</h2><ul class="aff-list"><li><a data-amazon="casco moto integral">Cascos integrales →</a></li><li><a data-amazon="visera iridium casco">Viseras iridium →</a></li><li><a data-amazon="pegatinas casco moto">Vinilos para casco →</a></li></ul><p class="disclosure" data-amazon-disclosure>Enlaces a Amazon. Como afiliado de Amazon obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p></section>
+<section class="card"><h2>Diseñador de cascos personalizados</h2><p>Personaliza un <strong>casco de moto o de F1</strong> en segundos: elige el color base, un diseño (franjas, llamas, bandera a cuadros o estrella), la visera (ahumada, transparente, iridium o dorada) y escribe tu nombre o apodo.</p><p>Ideal para inspirarte antes de pintar o vinilar tu casco real, o simplemente para presumir.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Puedo usar el diseño para pintar mi casco?</summary><p>Sí, como inspiración. Para pintar un casco homologado acude a un taller especializado: algunas pinturas y disolventes pueden dañar la carcasa.</p></details><details><summary>¿Es gratis?</summary><p>Sí.</p></details></section>
+
+</main>
+<footer><div class="wrap">
+<p>Juego/configurador gratuito para crear y compartir diseños. Las imágenes son ilustraciones; no vendemos estos productos.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
